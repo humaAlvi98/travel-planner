@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <rect width="800" height="600" fill="#f3f4f6"/>
+  <g fill="#9ca3af">
+    <path d="M400 220c-44.2 0-80 35.8-80 80s35.8 80 80 80 80-35.8 80-80-35.8-80-80-80zm0 130c-27.6 0-50-22.4-50-50s22.4-50 50-50 50 22.4 50 50-22.4 50-50 50z"/>
+    <path d="M520 180H280c-22.1 0-40 17.9-40 40v160c0 22.1 17.9 40 40 40h240c22.1 0 40-17.9 40-40V220c0-22.1-17.9-40-40-40zm10 200c0 5.5-4.5 10-10 10H280c-5.5 0-10-4.5-10-10V220c0-5.5 4.5-10 10-10h240c5.5 0 10 4.5 10 10v160z"/>
+    <circle cx="310" cy="250" r="20"/>
+  </g>
+  <text x="400" y="460" text-anchor="middle" fill="#6b7280" font-family="system-ui, sans-serif" font-size="24">No image available</text>
+</svg>
